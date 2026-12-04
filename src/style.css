@@ -258,6 +258,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
   background: rgba(10, 9, 15, 0.6);
 }
 .sheet-foot .primary { margin-top: 0; }
+.sheet-foot .coffee {
+  display: block;
+  width: max-content;
+  margin: 10px auto 0;
+  font-size: 12px;
+  color: inherit;
+  opacity: 0.6;
+  text-decoration: none;
+}
 .sheet h2 {
   font-family: 'Lilita One', sans-serif;
   font-weight: 400;
